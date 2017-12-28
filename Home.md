@@ -29,7 +29,8 @@
 
 ### 組み立て
 完成図を基に基板に上記部品をはんだ付けして組み立てます。
-
+![image](https://github.com/O-Junpei/TechnicalBookStore3/blob/master/documents/images/hardware/0.jpg)
+![image](https://github.com/O-Junpei/TechnicalBookStore3/blob/master/documents/images/hardware/1.jpg)
 ## ESPr-32にプログラムを書き込む
 
 ## 環境構築
@@ -83,6 +84,11 @@ RCS620SにFelicaカードを近づけ、効果音が鳴ったらハードは完�
 
 ### line notifyIDの取得
 Line NotifyよりAPIKeyを取得します。([https://notify-bot.line.me/ja/](https://notify-bot.line.me/ja/))
+
+![image](https://github.com/O-Junpei/TechnicalBookStore3/blob/master/documents/images/lineNotify/0.png)
+![image](https://github.com/O-Junpei/TechnicalBookStore3/blob/master/documents/images/lineNotify/1.png)
+![image](https://github.com/O-Junpei/TechnicalBookStore3/blob/master/documents/images/lineNotify/2.png)
+
 リポジトリのnotification.phpのAPIKeyを取得したAPIKeyに置き換え、サーバーにアップロードします。
 `ドメイン/ディレクトリ/notification.php?id=sm123`へブラウザからアクセスし、ラインに通知が行くことを確認します。
 最後にEspr-32のプログラム、get先を変更して完成です！！
