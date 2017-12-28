@@ -72,8 +72,10 @@ RCS620SにFelicaカードを近づけ、効果音が鳴ったらハードは完�
 
 ## サーバーサイドの実装
 このタイムカードはFelicaのIDを取得し、サーバーにgetでIDを送信します。
-今回は最低限の実装、Felicaのタッチをサーバー側で取得し、Lineに通知をします。
+今回は最低限の実装、Felicaのタッチをサーバー側で取得し、Lineに通知する仕組みを作ります。
 
 ### line notifyIDの取得
-
-[https://notify-bot.line.me/ja/](https://notify-bot.line.me/ja/)
+Line NotifyよりAPIKeyを取得します。([https://notify-bot.line.me/ja/](https://notify-bot.line.me/ja/))
+リポジトリのnotification.phpのAPIKeyを取得したAPIKeyに置き換え、サーバーにアップロードします。
+`ドメイン/ディレクトリ/notification.php?id=sm123`へブラウザからアクセスし、ラインに通知が行くことを確認します。
+最後にEspr-32のプログラム、get先を変更して完成です！！
