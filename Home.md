@@ -20,6 +20,10 @@
 * なべ小ねじ（＋）　Ｍ２．６×５　（１００個入）([http://akizukidenshi.com/catalog/g/gP-07324/](http://akizukidenshi.com/catalog/g/gP-07324/))
 * 六角ナット　Ｍ２．６×０．４５　（１００個入）([http://akizukidenshi.com/catalog/g/gP-11522/](http://akizukidenshi.com/catalog/g/gP-11522/))
 
+### 組み立て
+完成図を基に基板に上記部品をはんだ付けして組み立てます。
+
+## ESPr-32にプログラムを書き込む
 
 ## 環境構築
 
@@ -27,7 +31,6 @@
 [https://www.arduino.cc/en/main/software](https://www.arduino.cc/en/main/software)　より、Arduino用のIDEの最新版をダウンロードします。
 
 ### ArduinoIDEでESPr-32を使えるようにする
-
 
 ArduinoIDEのコンソールに以下のコマンドを入力し、ArduinoIDEからESPr-32へプログラムを書き込めるようにします。
 この記事([https://qiita.com/suigin/items/dcf704c05e98a00acae8](https://qiita.com/suigin/items/dcf704c05e98a00acae8))がわかりやすいので、参考にしてみてください。
@@ -59,7 +62,6 @@ Arduino向けRC-S620/S制御ライブラリ」ダウンロードページ([http:
 `  #include <pins_arduino.h>`
 `#endif`
 
-
 ## ハードにプログラムを書き込む
 リポジトリのespフォルダの中のesp.inoを開き、変数のssidとpasswordを環境に合わせて変更します。
 ライブラリや設定などに問題なければコンパイルが通ります。
@@ -68,3 +70,10 @@ Arduino向けRC-S620/S制御ライブラリ」ダウンロードページ([http:
 書き込みが無事終わったらスイッチを動かし、RCS620SとESPr-32を接続する。
 RCS620SにFelicaカードを近づけ、効果音が鳴ったらハードは完成です！！
 
+## サーバーサイドの実装
+このタイムカードはFelicaのIDを取得し、サーバーにgetでIDを送信します。
+今回は最低限の実装、Felicaのタッチをサーバー側で取得し、Lineに通知をします。
+
+### line notifyIDの取得
+
+[https://notify-bot.line.me/ja/](https://notify-bot.line.me/ja/)
