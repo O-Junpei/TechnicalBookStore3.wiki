@@ -29,7 +29,10 @@
 
 ### 組み立て
 完成図を基に基板に上記部品をはんだ付けして組み立てます。
+2枚目の図のように、[基板]->[ピンソケット(メス)]->[ピンヘッダー(オス)]->[ESP or SD or Felicaピッチ変換基板]となるように半田付けをしてください。
 ![image](https://github.com/O-Junpei/TechnicalBookStore3/blob/master/documents/images/hardware/0.jpg)
+一枚目を右側から見た図
+![image](https://github.com/O-Junpei/TechnicalBookStore3/blob/master/documents/images/hardware/2.png)
 ![image](https://github.com/O-Junpei/TechnicalBookStore3/blob/master/documents/images/hardware/1.jpg)
 ## ESPr-32にプログラムを書き込む
 
